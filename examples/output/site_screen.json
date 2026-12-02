@@ -1,0 +1,142 @@
+[
+  {
+    "site_id": "S01",
+    "site_name": "Site Alpha",
+    "status": "screen pass",
+    "firm_facility_mw": 72,
+    "target_it_mw": 50,
+    "required_facility_mw": 61.0,
+    "max_supported_it_mw": 59.01639344262295,
+    "facility_mw_shortfall": 0,
+    "facility_mw_headroom": 11.0,
+    "pue": 1.22,
+    "expected_service_date": "2028-04-01",
+    "days_after_required": -90,
+    "annual_facility_mwh": 454206.0,
+    "annual_energy_usd": 28160772.0,
+    "annual_demand_usd": 8052000.0,
+    "annual_power_cost_usd": 36212772.0,
+    "blended_usd_per_facility_mwh": 79.72763900080581,
+    "missing_evidence": [],
+    "flags": []
+  },
+  {
+    "site_id": "S05",
+    "site_name": "Site Echo",
+    "status": "screen pass",
+    "firm_facility_mw": 65,
+    "target_it_mw": 50,
+    "required_facility_mw": 64.0,
+    "max_supported_it_mw": 50.78125,
+    "facility_mw_shortfall": 0,
+    "facility_mw_headroom": 1.0,
+    "pue": 1.28,
+    "expected_service_date": "2028-06-01",
+    "days_after_required": -29,
+    "annual_facility_mwh": 476544.0,
+    "annual_energy_usd": 27639552.0,
+    "annual_demand_usd": 9984000.0,
+    "annual_power_cost_usd": 37623552.0,
+    "blended_usd_per_facility_mwh": 78.95084609186141,
+    "missing_evidence": [],
+    "flags": []
+  },
+  {
+    "site_id": "S02",
+    "site_name": "Site Bravo",
+    "status": "conditional",
+    "firm_facility_mw": 68,
+    "target_it_mw": 50,
+    "required_facility_mw": 59.0,
+    "max_supported_it_mw": 57.6271186440678,
+    "facility_mw_shortfall": 0,
+    "facility_mw_headroom": 9.0,
+    "pue": 1.18,
+    "expected_service_date": "2028-01-15",
+    "days_after_required": -167,
+    "annual_facility_mwh": 439314.0,
+    "annual_energy_usd": 21087072.0,
+    "annual_demand_usd": 5664000.0,
+    "annual_power_cost_usd": 26751072.0,
+    "blended_usd_per_facility_mwh": 60.8928283642224,
+    "missing_evidence": [
+      "interconnection_study"
+    ],
+    "flags": [
+      "evidence incomplete"
+    ]
+  },
+  {
+    "site_id": "S03",
+    "site_name": "Site Charlie",
+    "status": "not ready",
+    "firm_facility_mw": 48,
+    "target_it_mw": 50,
+    "required_facility_mw": 57.49999999999999,
+    "max_supported_it_mw": 41.73913043478261,
+    "facility_mw_shortfall": 9.499999999999993,
+    "facility_mw_headroom": -9.499999999999993,
+    "pue": 1.15,
+    "expected_service_date": "2027-12-01",
+    "days_after_required": -212,
+    "annual_facility_mwh": 428144.99999999994,
+    "annual_energy_usd": 16269509.999999998,
+    "annual_demand_usd": 4139999.999999999,
+    "annual_power_cost_usd": 20409509.999999996,
+    "blended_usd_per_facility_mwh": 47.6696212731668,
+    "missing_evidence": [],
+    "flags": [
+      "firm MW shortfall"
+    ]
+  },
+  {
+    "site_id": "S04",
+    "site_name": "Site Delta",
+    "status": "not ready",
+    "firm_facility_mw": 90,
+    "target_it_mw": 50,
+    "required_facility_mw": 65.0,
+    "max_supported_it_mw": 69.23076923076923,
+    "facility_mw_shortfall": 0,
+    "facility_mw_headroom": 25.0,
+    "pue": 1.3,
+    "expected_service_date": "2029-03-01",
+    "days_after_required": 244,
+    "annual_facility_mwh": 483990.0,
+    "annual_energy_usd": 16939650.0,
+    "annual_demand_usd": 5460000.0,
+    "annual_power_cost_usd": 22399650.0,
+    "blended_usd_per_facility_mwh": 46.281224818694604,
+    "missing_evidence": [],
+    "flags": [
+      "energization after required date"
+    ]
+  },
+  {
+    "site_id": "S06",
+    "site_name": "Site Foxtrot",
+    "status": "not ready",
+    "firm_facility_mw": 80,
+    "target_it_mw": 50,
+    "required_facility_mw": 60.0,
+    "max_supported_it_mw": 66.66666666666667,
+    "facility_mw_shortfall": 0,
+    "facility_mw_headroom": 20.0,
+    "pue": 1.2,
+    "expected_service_date": null,
+    "days_after_required": null,
+    "annual_facility_mwh": 446760.0,
+    "annual_energy_usd": 17870400.0,
+    "annual_demand_usd": 6480000.0,
+    "annual_power_cost_usd": 24350400.0,
+    "blended_usd_per_facility_mwh": 54.5044319097502,
+    "missing_evidence": [
+      "utility_capacity_letter",
+      "interconnection_study"
+    ],
+    "flags": [
+      "energization date unknown",
+      "evidence incomplete"
+    ]
+  }
+]

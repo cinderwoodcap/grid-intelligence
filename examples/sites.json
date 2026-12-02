@@ -1,0 +1,99 @@
+{
+  "project": {
+    "target_it_mw": 50,
+    "annual_load_factor": 0.85,
+    "required_service_date": "2028-06-30"
+  },
+  "sites": [
+    {
+      "id": "S01",
+      "name": "Site Alpha",
+      "firm_service_mw": 72,
+      "pue": 1.22,
+      "expected_service_date": "2028-04-01",
+      "energy_usd_per_mwh": 62,
+      "demand_usd_per_kw_month": 11,
+      "evidence": {
+        "utility_capacity_letter": "Synthetic reference S01-utility_capacity_letter",
+        "interconnection_study": "Synthetic reference S01-interconnection_study",
+        "tariff_quote": "Synthetic reference S01-tariff_quote",
+        "site_control": "Synthetic reference S01-site_control"
+      }
+    },
+    {
+      "id": "S02",
+      "name": "Site Bravo",
+      "firm_service_mw": 68,
+      "pue": 1.18,
+      "expected_service_date": "2028-01-15",
+      "energy_usd_per_mwh": 48,
+      "demand_usd_per_kw_month": 8,
+      "evidence": {
+        "utility_capacity_letter": "Synthetic reference S02-utility_capacity_letter",
+        "interconnection_study": null,
+        "tariff_quote": "Synthetic reference S02-tariff_quote",
+        "site_control": "Synthetic reference S02-site_control"
+      }
+    },
+    {
+      "id": "S03",
+      "name": "Site Charlie",
+      "firm_service_mw": 48,
+      "pue": 1.15,
+      "expected_service_date": "2027-12-01",
+      "energy_usd_per_mwh": 38,
+      "demand_usd_per_kw_month": 6,
+      "evidence": {
+        "utility_capacity_letter": "Synthetic reference S03-utility_capacity_letter",
+        "interconnection_study": "Synthetic reference S03-interconnection_study",
+        "tariff_quote": "Synthetic reference S03-tariff_quote",
+        "site_control": "Synthetic reference S03-site_control"
+      }
+    },
+    {
+      "id": "S04",
+      "name": "Site Delta",
+      "firm_service_mw": 90,
+      "pue": 1.3,
+      "expected_service_date": "2029-03-01",
+      "energy_usd_per_mwh": 35,
+      "demand_usd_per_kw_month": 7,
+      "evidence": {
+        "utility_capacity_letter": "Synthetic reference S04-utility_capacity_letter",
+        "interconnection_study": "Synthetic reference S04-interconnection_study",
+        "tariff_quote": "Synthetic reference S04-tariff_quote",
+        "site_control": "Synthetic reference S04-site_control"
+      }
+    },
+    {
+      "id": "S05",
+      "name": "Site Echo",
+      "firm_service_mw": 65,
+      "pue": 1.28,
+      "expected_service_date": "2028-06-01",
+      "energy_usd_per_mwh": 58,
+      "demand_usd_per_kw_month": 13,
+      "evidence": {
+        "utility_capacity_letter": "Synthetic reference S05-utility_capacity_letter",
+        "interconnection_study": "Synthetic reference S05-interconnection_study",
+        "tariff_quote": "Synthetic reference S05-tariff_quote",
+        "site_control": "Synthetic reference S05-site_control"
+      }
+    },
+    {
+      "id": "S06",
+      "name": "Site Foxtrot",
+      "firm_service_mw": 80,
+      "pue": 1.2,
+      "expected_service_date": null,
+      "energy_usd_per_mwh": 40,
+      "demand_usd_per_kw_month": 9,
+      "evidence": {
+        "utility_capacity_letter": null,
+        "interconnection_study": null,
+        "tariff_quote": "Synthetic reference S06-tariff_quote",
+        "site_control": "Synthetic reference S06-site_control"
+      }
+    }
+  ]
+}

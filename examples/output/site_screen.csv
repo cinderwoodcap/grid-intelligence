@@ -1,0 +1,7 @@
+site_id,site_name,status,firm_facility_mw,target_it_mw,required_facility_mw,max_supported_it_mw,facility_mw_shortfall,facility_mw_headroom,pue,expected_service_date,days_after_required,annual_facility_mwh,annual_energy_usd,annual_demand_usd,annual_power_cost_usd,blended_usd_per_facility_mwh,missing_evidence,flags
+S01,Site Alpha,screen pass,72,50,61.0,59.01639344262295,0,11.0,1.22,2028-04-01,-90,454206.0,28160772.0,8052000.0,36212772.0,79.72763900080581,,
+S05,Site Echo,screen pass,65,50,64.0,50.78125,0,1.0,1.28,2028-06-01,-29,476544.0,27639552.0,9984000.0,37623552.0,78.95084609186141,,
+S02,Site Bravo,conditional,68,50,59.0,57.6271186440678,0,9.0,1.18,2028-01-15,-167,439314.0,21087072.0,5664000.0,26751072.0,60.8928283642224,interconnection_study,evidence incomplete
+S03,Site Charlie,not ready,48,50,57.49999999999999,41.73913043478261,9.499999999999993,-9.499999999999993,1.15,2027-12-01,-212,428144.99999999994,16269509.999999998,4139999.999999999,20409509.999999996,47.6696212731668,,firm MW shortfall
+S04,Site Delta,not ready,90,50,65.0,69.23076923076923,0,25.0,1.3,2029-03-01,244,483990.0,16939650.0,5460000.0,22399650.0,46.281224818694604,,energization after required date
+S06,Site Foxtrot,not ready,80,50,60.0,66.66666666666667,0,20.0,1.2,,,446760.0,17870400.0,6480000.0,24350400.0,54.5044319097502,utility_capacity_letter; interconnection_study,energization date unknown; evidence incomplete
